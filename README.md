@@ -1,4 +1,3 @@
-# Abilitya Video Compositor releases
+# Abilitya Video Compositor
 
-This repository distributes signed OBS plugin installers and OTA manifests.
-Source code is maintained separately.
+[Releases](https://github.com/Abilitya/video-compositor-releases/releases)
